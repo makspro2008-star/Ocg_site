@@ -1,0 +1,231 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #fffaf3;
+    color: #2a231d;
+    font: 1rem/1.6 system-ui, sans-serif;
+}
+
+a {
+    color: inherit;
+}
+
+.wrap {
+    width: min(94%, 960px);
+    margin-inline: auto;
+}
+
+.header-inner,
+.footer-inner,
+nav,
+.brand,
+.social {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.header-inner,
+.footer-inner {
+    justify-content: space-between;
+    padding-block: 0.9rem;
+}
+
+.brand,
+nav a {
+    text-decoration: none;
+}
+
+.brand {
+    gap: 0.45rem;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background: #efdec8;
+}
+
+.hero-inner {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    gap: 2rem;
+    padding-block: 4rem;
+}
+
+.hero-cup {
+    width: min(100%, 220px);
+    height: auto;
+    justify-self: center;
+}
+
+h1,
+h2 {
+    margin: 0 0 1rem;
+    font-family: Georgia, serif;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: clamp(2.6rem, 8vw, 5rem);
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+.label {
+    margin-block: 0 0.4rem;
+    font-weight: bold;
+}
+
+.button {
+    display: inline-block;
+    background: #5b3325;
+    color: white;
+    padding: 0.65rem 1rem;
+    border: 0;
+    border-radius: 0.4rem;
+    text-decoration: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #754331;
+}
+
+.section {
+    padding-block: 2rem;
+}
+
+.menu,
+.gallery,
+.contacts {
+    display: grid;
+    gap: 1rem;
+}
+
+.menu,
+.contacts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.menu {
+    padding: 0;
+    list-style: none;
+}
+
+/* Попробуй поменять фон, рамку и скругление карточек меню. */
+.menu li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.8rem 1rem;
+    background: #f7ecdf;
+    border: 1px solid #ddcdbb;
+    border-radius: 0.4rem;
+}
+
+.gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.gallery img,
+.photo-placeholder {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 0.4rem;
+}
+
+.gallery img {
+    display: block;
+    object-fit: cover;
+}
+
+.photo-placeholder {
+    display: grid;
+    place-items: center;
+    padding: 0.5rem;
+    border: 1px dashed #9f8068;
+    background: #f3e7d8;
+    text-align: center;
+}
+
+label,
+input,
+textarea {
+    display: block;
+    width: 100%;
+}
+
+input,
+textarea {
+    margin-bottom: 0.7rem;
+    padding: 0.5rem;
+    border: 1px solid #9f8068;
+    border-radius: 0.3rem;
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.note {
+    color: #665348;
+}
+
+footer {
+    background: #efdec8;
+}
+
+.social a {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1px solid #9f8068;
+    border-radius: 50%;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .hero-inner,
+    .contacts,
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-inner {
+        padding-block: 2rem;
+    }
+
+    .hero-cup {
+        width: 120px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>На паузе</title>
+    <link rel="icon" href="cup.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="wrap header-inner">
+            <a class="brand" href="#home">
+                <img src="cup.svg" width="32" height="32" alt="">
+                На паузе
+            </a>
+            <nav aria-label="Разделы сайта">
+                <a href="#home">Главная</a>
+                <a href="#menu">Меню</a>
+                <a href="#gallery">Галерея</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="wrap hero-inner">
+                <div>
+                    <p class="label">Кофейня</p>
+                    <h1>На паузе</h1>
+                    <p>Кофейня, созданная для студентов ГУАП, в которой можно взять паузу от студенческой суеты и насладиться вкусом ароматного свежесваренного кофе из зерен которые привезли прямиком с кофейных плантаций гуманитарного факультета ГУАП, над которым со всей любовью трудился не один биоинженер :)</p>
+                    <p>Так же у нас есть невероятно вкусная выпечка от пекарей с образованием прямиком из Французской области :) </p>
+                    <a class="button" href="#menu">Посмотреть меню</a>
+                </div>
+                <img class="hero-cup" src="cup.svg" width="220" height="220" alt="" >
+            </div>
+        </section>
+
+        <section class="wrap section" id="menu">
+            <h2>Меню</h2>
+            <ul class="menu">
+                <li><span>Эспрессо</span><strong>90 ₽</strong></li>
+                <li><span>Американо</span><strong>119 ₽</strong></li>
+                <li><span>Капучино</span><strong>149 ₽</strong></li>
+                <li><span>Латте</span><strong>189 ₽</strong></li>
+                <li><span>Раф</span><strong>219 ₽</strong></li>
+                <li><span>Круассан</span><strong>119 ₽</strong></li>
+                <li><span>Тортик (Целиком)</span><strong>549 ₽</strong></li>
+                <li><span>Тортик (Кусочек)</span><strong>119 ₽</strong></li>
+            </ul>
+        </section>
+
+        <section class="wrap section" id="gallery">
+            <h2>Галерея</h2>
+            <div class="gallery">
+                <img src="img/KOFE.png" alt="Чашка кофе">
+                <img src="img/zerna2.png" alt="Кофейные зерна">
+                <img src="img/Tort.png" alt="Десерт">
+            </div>
+        </section>
+
+        <section class="wrap section" id="contacts">
+            <h2>Контакты</h2>
+            <div class="contacts">
+                <div>
+                    <p>Ежедневно с 9:00 до 20:00</p>
+                    <p>г. Санкт-Петербург, ул. Большая Морская, д. 67, 190000 </p>
+                    <p><a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+                    <p><a href="mailto:cafe@example.com"> on_pause@example.com</a></p>
+                    <p class="note">Контакты приведены для примера и не являются действительными.</p>
+                </div>
+                <form id="feedback">
+                    <p class="note">Учебная форма. Сообщения не отправляются.</p>
+                    <label for="name">Имя</label>
+                    <input id="name" name="name" autocomplete="name" required>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                    <button class="button" type="submit">Проверить поля</button>
+                    <p id="form-status" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap footer-inner">
+            <p>© 2026 «На паузе» · Учебный проект</p>
+            <div class="social">
+                <a href="https://vk.ru/id561722611" aria-label="ВКонтакте"><span aria-hidden="true">VK</span></a>
+                <a href="https://t.me/on_pause_ocg" aria-label="Telegram"><span aria-hidden="true">TG</span></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
