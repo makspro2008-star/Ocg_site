@@ -128,7 +128,6 @@ h2 {
     list-style: none;
 }
 
-/* Попробуй поменять фон, рамку и скругление карточек меню. */
 .menu li {
     display: flex;
     flex-wrap: wrap;
@@ -137,7 +136,7 @@ h2 {
     padding: 0.8rem 1rem;
     background: #f7ecdf;
     border: 1px solid #ddcdbb;
-    border-radius: 0.4rem;
+    border-radius: 0.5rem;
 }
 
 .gallery {
